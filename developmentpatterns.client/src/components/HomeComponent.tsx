@@ -42,6 +42,7 @@ function HomeComponent() {
                 </tbody>
             </table>;
             <div>Heeloo testing fetch</div>
+            <div>Hello from test branch</div>
         </div>
 
     return (
