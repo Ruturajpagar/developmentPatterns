@@ -41,6 +41,7 @@ function HomeComponent() {
                     )}
                 </tbody>
             </table>;
+            <div>Heeloo testing fetch</div>
         </div>
 
     return (
